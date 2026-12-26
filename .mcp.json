@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "mongo-doctor": { "command": "node", "args": ["src/server.ts"] }
+  }
+}
