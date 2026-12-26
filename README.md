@@ -195,7 +195,7 @@ Do not use an admin login of the target server here. Then the only login mongo-d
 ### Step 4: Install and configure
 
 ```sh
-git clone <repository-url> mongo-doctor
+git clone https://github.com/Kal-EL517/mongo-doctor.git
 cd mongo-doctor
 npm install
 cp .env.example .env
